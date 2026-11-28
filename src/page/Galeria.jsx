@@ -83,7 +83,7 @@ function Detail({ work, onClose }) {
                   animate={{ opacity: 1, scale: 1 }}
                   exit={{ opacity: 0, scale: 0.98 }}
                   transition={{ duration: 0.35, ease: [0.22, 1, 0.36, 1] }}
-                  style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'cover' }}
+                  style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'contain', background: '#0b1220' }}
                 />
               </AnimatePresence>
               {work.images.length > 1 && (
@@ -116,7 +116,7 @@ function Detail({ work, onClose }) {
                     whileHover={{ scale: 1.06 }}
                     whileTap={{ scale: 0.96 }}
                     style={{
-                      width: 72, height: 54, objectFit: 'cover', borderRadius: 8, cursor: 'pointer',
+                      width: 72, height: 54, objectFit: 'contain', borderRadius: 8, cursor: 'pointer', background: '#0b1220',
                       border: i === imgIndex ? '2px solid var(--accent-primary)' : '2px solid transparent',
                       opacity: i === imgIndex ? 1 : 0.6,
                       flexShrink: 0,
