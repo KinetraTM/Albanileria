@@ -74,6 +74,12 @@ function Detail({ work, onClose }) {
           {/* Galería de imágenes */}
           <div style={{ background: 'var(--bg-primary)', padding: 20, display: 'flex', flexDirection: 'column', gap: 12 }}>
             <div style={{ position: 'relative', borderRadius: 14, overflow: 'hidden', height: 340, background: '#0b1220' }}>
+              <img
+                src={work.images[imgIndex]}
+                alt=""
+                aria-hidden="true"
+                style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'cover', filter: 'blur(18px) brightness(0.5) saturate(1.1)', transform: 'scale(1.12)', zIndex: 0 }}
+              />
               <AnimatePresence mode="wait">
                 <motion.img
                   key={imgIndex}
@@ -83,7 +89,7 @@ function Detail({ work, onClose }) {
                   animate={{ opacity: 1, scale: 1 }}
                   exit={{ opacity: 0, scale: 0.98 }}
                   transition={{ duration: 0.35, ease: [0.22, 1, 0.36, 1] }}
-                  style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'contain', background: '#0b1220' }}
+                  style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'contain', zIndex: 1 }}
                 />
               </AnimatePresence>
               {work.images.length > 1 && (
