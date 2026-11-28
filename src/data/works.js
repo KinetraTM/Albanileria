@@ -60,8 +60,8 @@ export const works = [
       "Revestimiento cerámico",
       "Instalación eléctrica nueva",
     ],
-    coverImage: "/assets/obra2.jpg",
-    images: ["/assets/obra2.jpg"],
+    coverImage: banio_completo,
+    images: [banio_completo],
     featured: true,
   },
   {
@@ -80,8 +80,8 @@ export const works = [
       "Piso de porcelanato",
       "Integración con jardín",
     ],
-    coverImage: "/assets/obra3.jpg",
-    images: ["/assets/obra3.jpg"],
+    coverImage: casa8,
+    images: [casa8],
     featured: true,
   },
   {
@@ -154,8 +154,8 @@ export const works = [
       "Pintura exterior",
       "Cimientos de hormigón",
     ],
-    coverImage: "/assets/obra6.jpg",
-    images: ["/assets/obra6.jpg"],
+    coverImage: losa11,
+    images: [losa11],
     featured: false,
   },
   {

@@ -8,7 +8,7 @@ import NotFound from './page/NotFound';
 export default function App() {
   return (
     <ReactLenis root options={{ lerp: 0.08, duration: 1.2, smoothWheel: true }}>
-      <BrowserRouter>
+      <BrowserRouter basename={import.meta.env.BASE_URL.replace(/\/$/, '')}>
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/obras" element={<Galeria />} />
