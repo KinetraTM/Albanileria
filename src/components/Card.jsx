@@ -15,7 +15,6 @@ export default function Card({ title, text, image, meta, children, variants = st
     >
       {image && (
         <div className="card__img-wrap">
-          <img className="card__img card__img--bg" src={image} alt="" aria-hidden="true" />
           <img className="card__img" src={image} alt={title} loading="lazy" />
         </div>
       )}
